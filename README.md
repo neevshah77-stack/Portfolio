@@ -46,10 +46,3 @@ npm run dev
 Open [http://localhost:5173](http://localhost:5173) in your browser.
 
 ---
-
-## 🖼️ How to Update Your Profile Photo
-Your photo is currently loaded from `public/neev.jpg`.
-To use your exact LinkedIn profile photo:
-1. Save your LinkedIn photo as `neev.jpg`.
-2. Replace the file at `public/neev.jpg`.
-3. It will update immediately!
